@@ -1,11 +1,10 @@
-# Hola, soy Samitchi
+# Hola, soy Sami
 
 Bienvenido/a a mi perfil de GitHub.
 
 ## Sobre mí
 
-- Me interesa seguir aprendiendo y construyendo proyectos.
-- Siempre abierto/a a colaborar y compartir conocimiento.
+
 
 ## Tecnologías
 

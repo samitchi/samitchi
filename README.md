@@ -1,10 +1,10 @@
-# Hola, soy Sami
+# Hola, soy Sami😊
 
 Bienvenido/a a mi perfil de GitHub.
 
 ## Sobre mí
 
-
+Sin comentarios...
 
 ## Tecnologías
 
